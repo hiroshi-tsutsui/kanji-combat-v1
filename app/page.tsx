@@ -12,7 +12,7 @@ export default function Home() {
           <p className="mb-4 text-xl">Defeat monsters by writing the correct Kanji!</p>
           <div className="p-8 border-4 border-red-600 rounded-lg bg-slate-800">
             <p className="text-6xl mb-4">火</p>
-            <input type="text" placeholder="Reading?" className="text-black p-2 rounded" />
+            <input type="text" placeholder="Reading? (v0.7.2)" className="text-black p-2 rounded" />
             <button className="ml-2 bg-red-600 px-4 py-2 rounded font-bold hover:bg-red-700">ATTACK</button>
           </div>
         </div>
